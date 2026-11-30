@@ -1,0 +1,1086 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "ceiling_turret",
+  "model_identifier": "ceiling_turret",
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "resolution": {
+    "width": 256,
+    "height": 256
+  },
+  "elements": [
+    {
+      "name": "Mount_b1",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -9.0,
+        -2.6,
+        -9.0
+      ],
+      "to": [
+        9.0,
+        1.2,
+        9.0
+      ],
+      "origin": [
+        0.0,
+        -0.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            1,
+            37,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            39,
+            1,
+            75,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            77,
+            1,
+            113,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            115,
+            1,
+            151,
+            9
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            153,
+            1,
+            189,
+            37
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            191,
+            1,
+            227,
+            37
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001003"
+    },
+    {
+      "name": "Mount_b2",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -7.2,
+        -3.6,
+        -7.2
+      ],
+      "to": [
+        7.2,
+        -2.4,
+        7.2
+      ],
+      "origin": [
+        0.0,
+        -3.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            39,
+            30,
+            41
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            1,
+            39,
+            30,
+            41
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            1,
+            39,
+            30,
+            41
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            1,
+            39,
+            30,
+            41
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            32,
+            39,
+            61,
+            68
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            39,
+            61,
+            68
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001004"
+    },
+    {
+      "name": "Mount_b3",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -6.4,
+        -7.8,
+        -2.0
+      ],
+      "to": [
+        -4.4,
+        -2.8,
+        2.0
+      ],
+      "origin": [
+        -5.4,
+        -5.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            63,
+            39,
+            67,
+            49
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            69,
+            39,
+            73,
+            49
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            75,
+            39,
+            83,
+            49
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            85,
+            39,
+            93,
+            49
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            95,
+            39,
+            99,
+            47
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            101,
+            39,
+            105,
+            47
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001005"
+    },
+    {
+      "name": "Mount_b4",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        4.4,
+        -7.8,
+        -2.0
+      ],
+      "to": [
+        6.4,
+        -2.8,
+        2.0
+      ],
+      "origin": [
+        5.4,
+        -5.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            63,
+            39,
+            67,
+            49
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            69,
+            39,
+            73,
+            49
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            75,
+            39,
+            83,
+            49
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            85,
+            39,
+            93,
+            49
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            95,
+            39,
+            99,
+            47
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            101,
+            39,
+            105,
+            47
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001006"
+    },
+    {
+      "name": "GimbalHead_b5",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -4.4,
+        -9.2,
+        -5.5
+      ],
+      "to": [
+        4.4,
+        -3.6,
+        5.2
+      ],
+      "origin": [
+        0.0,
+        -6.4,
+        -0.15
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            107,
+            39,
+            125,
+            50
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            127,
+            39,
+            145,
+            50
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            147,
+            39,
+            168,
+            50
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            170,
+            39,
+            191,
+            50
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            193,
+            39,
+            211,
+            60
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            213,
+            39,
+            231,
+            60
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001008"
+    },
+    {
+      "name": "GimbalHead_b6",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -3.8,
+        -4.2,
+        -4.6
+      ],
+      "to": [
+        3.8,
+        -3.1,
+        4.4
+      ],
+      "origin": [
+        0.0,
+        -3.65,
+        -0.1
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            233,
+            39,
+            248,
+            41
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            1,
+            70,
+            16,
+            72
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            18,
+            70,
+            36,
+            72
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            38,
+            70,
+            56,
+            72
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            58,
+            70,
+            73,
+            88
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            75,
+            70,
+            90,
+            88
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001009"
+    },
+    {
+      "name": "GimbalHead_b7",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -4.6,
+        -7.6,
+        -2.5
+      ],
+      "to": [
+        4.6,
+        -6.0,
+        2.5
+      ],
+      "origin": [
+        0.0,
+        -6.8,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            92,
+            70,
+            110,
+            73
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            112,
+            70,
+            130,
+            73
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            132,
+            70,
+            142,
+            73
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            144,
+            70,
+            154,
+            73
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            156,
+            70,
+            174,
+            80
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            176,
+            70,
+            194,
+            80
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001010"
+    },
+    {
+      "name": "GimbalHead_b8",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -2.2,
+        -8.2,
+        -6.3
+      ],
+      "to": [
+        2.2,
+        -4.6,
+        -5.2
+      ],
+      "origin": [
+        0.0,
+        -6.4,
+        -5.75
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            196,
+            70,
+            205,
+            77
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            196,
+            70,
+            205,
+            77
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            207,
+            70,
+            209,
+            77
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            207,
+            70,
+            209,
+            77
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            211,
+            70,
+            220,
+            72
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            211,
+            70,
+            220,
+            72
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001011"
+    },
+    {
+      "name": "GimbalHead_b9",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -4.2,
+        -8.2,
+        -13.5
+      ],
+      "to": [
+        -2.2,
+        -6.2,
+        -4.8
+      ],
+      "origin": [
+        -3.2,
+        -7.2,
+        -9.15
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            222,
+            70,
+            226,
+            74
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            228,
+            70,
+            232,
+            74
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            234,
+            70,
+            251,
+            74
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            1,
+            90,
+            18,
+            94
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            20,
+            90,
+            24,
+            107
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            26,
+            90,
+            30,
+            107
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001012"
+    },
+    {
+      "name": "GimbalHead_b10",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -4.35,
+        -8.35,
+        -14.2
+      ],
+      "to": [
+        -2.05,
+        -6.05,
+        -13.1
+      ],
+      "origin": [
+        -3.2,
+        -7.2,
+        -13.65
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            90,
+            37,
+            95
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            90,
+            37,
+            95
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            39,
+            90,
+            41,
+            95
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            39,
+            90,
+            41,
+            95
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            43,
+            90,
+            48,
+            92
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            43,
+            90,
+            48,
+            92
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001013"
+    },
+    {
+      "name": "GimbalHead_b11",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        2.2,
+        -8.2,
+        -13.5
+      ],
+      "to": [
+        4.2,
+        -6.2,
+        -4.8
+      ],
+      "origin": [
+        3.2,
+        -7.2,
+        -9.15
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            222,
+            70,
+            226,
+            74
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            228,
+            70,
+            232,
+            74
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            234,
+            70,
+            251,
+            74
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            1,
+            90,
+            18,
+            94
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            20,
+            90,
+            24,
+            107
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            26,
+            90,
+            30,
+            107
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001014"
+    },
+    {
+      "name": "GimbalHead_b12",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        2.05,
+        -8.35,
+        -14.2
+      ],
+      "to": [
+        4.35,
+        -6.05,
+        -13.1
+      ],
+      "origin": [
+        3.2,
+        -7.2,
+        -13.65
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            90,
+            37,
+            95
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            90,
+            37,
+            95
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            39,
+            90,
+            41,
+            95
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            39,
+            90,
+            41,
+            95
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            43,
+            90,
+            48,
+            92
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            43,
+            90,
+            48,
+            92
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001015"
+    }
+  ],
+  "outliner": [
+    {
+      "name": "Root",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-000000001001",
+      "export": true,
+      "visibility": true,
+      "children": [
+        {
+          "name": "Mount",
+          "origin": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "uuid": "00000000-0000-4000-8000-000000001002",
+          "export": true,
+          "visibility": true,
+          "children": [
+            "00000000-0000-4000-8000-000000001003",
+            "00000000-0000-4000-8000-000000001004",
+            "00000000-0000-4000-8000-000000001005",
+            "00000000-0000-4000-8000-000000001006",
+            {
+              "name": "GimbalHead",
+              "origin": [
+                0.0,
+                -6.2,
+                0.0
+              ],
+              "rotation": [
+                0,
+                0,
+                0
+              ],
+              "uuid": "00000000-0000-4000-8000-000000001007",
+              "export": true,
+              "visibility": true,
+              "children": [
+                "00000000-0000-4000-8000-000000001008",
+                "00000000-0000-4000-8000-000000001009",
+                "00000000-0000-4000-8000-000000001010",
+                "00000000-0000-4000-8000-000000001011",
+                "00000000-0000-4000-8000-000000001012",
+                "00000000-0000-4000-8000-000000001013",
+                "00000000-0000-4000-8000-000000001014",
+                "00000000-0000-4000-8000-000000001015"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "path": "ceiling_turret.png",
+      "name": "ceiling_turret.png",
+      "id": "0",
+      "width": 256,
+      "height": 256,
+      "uv_width": 256,
+      "uv_height": 256,
+      "mode": "bitmap",
+      "saved": true,
+      "source": "data:image/png;base64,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"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+Open-Source Fonts Bundled for HTML5 / WebGL2 & Cross-Platform Localization
+All bundled fonts are licensed under the SIL Open Font License, Version 1.1 (OFL-1.1):
+
+1. Chakra Petch Bold (ChakraPetch-Bold.ttf)
+   Copyright (c) 2018 Cadson Demak — https://fonts.google.com/specimen/Chakra+Petch
+   License: SIL Open Font License 1.1
+
+2. JetBrains Mono Variable (JetBrainsMono-Bold.ttf)
+   Copyright (c) 2020 JetBrains s.r.o. — https://fonts.google.com/specimen/JetBrains+Mono
+   License: SIL Open Font License 1.1
+
+3. Noto Sans SC Subset (NotoSansCJK-Subset.ttf — subsetted for Web performance)
+   Copyright (c) 2014–2024 Google LLC — https://fonts.google.com/noto/specimen/Noto+Sans+SC
+   License: SIL Open Font License 1.1

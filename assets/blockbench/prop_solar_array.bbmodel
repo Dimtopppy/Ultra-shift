@@ -1,0 +1,2064 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "prop_solar_array",
+  "model_identifier": "prop_solar_array",
+  "visible_box": [
+    1,
+    1,
+    0
+  ],
+  "resolution": {
+    "width": 256,
+    "height": 256
+  },
+  "elements": [
+    {
+      "name": "Root_b1",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -4.5,
+        0.0,
+        -4.5
+      ],
+      "to": [
+        4.5,
+        4.0,
+        4.5
+      ],
+      "origin": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            1,
+            19,
+            9
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            21,
+            1,
+            39,
+            9
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            41,
+            1,
+            59,
+            9
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            61,
+            1,
+            79,
+            9
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            81,
+            1,
+            99,
+            19
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            101,
+            1,
+            119,
+            19
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001002"
+    },
+    {
+      "name": "Root_b2",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -2.2,
+        4.0,
+        -2.2
+      ],
+      "to": [
+        2.2,
+        22.0,
+        2.2
+      ],
+      "origin": [
+        0.0,
+        13.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            121,
+            1,
+            130,
+            37
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            132,
+            1,
+            141,
+            37
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            143,
+            1,
+            152,
+            37
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            154,
+            1,
+            163,
+            37
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            165,
+            1,
+            174,
+            10
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            176,
+            1,
+            185,
+            10
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001003"
+    },
+    {
+      "name": "Root_b3",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -3.4,
+        21.0,
+        -3.4
+      ],
+      "to": [
+        3.4,
+        27.0,
+        3.4
+      ],
+      "origin": [
+        0.0,
+        24.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            187,
+            1,
+            201,
+            13
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            203,
+            1,
+            217,
+            13
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            219,
+            1,
+            233,
+            13
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            235,
+            1,
+            249,
+            13
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            1,
+            39,
+            15,
+            53
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            17,
+            39,
+            31,
+            53
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001004"
+    },
+    {
+      "name": "Wings_b4",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -46.0,
+        -1.2,
+        -1.2
+      ],
+      "to": [
+        46.0,
+        1.2,
+        1.2
+      ],
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            33,
+            39,
+            81,
+            44
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            83,
+            39,
+            131,
+            44
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            133,
+            39,
+            138,
+            44
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            140,
+            39,
+            145,
+            44
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            147,
+            39,
+            195,
+            44
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            197,
+            39,
+            245,
+            44
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001006"
+    },
+    {
+      "name": "Wings_b5",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -18.2,
+        -8.5,
+        -0.7
+      ],
+      "to": [
+        -6.0,
+        -1.8,
+        0.7
+      ],
+      "origin": [
+        -12.1,
+        -5.15,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            55,
+            25,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            27,
+            55,
+            51,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            53,
+            55,
+            56,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            58,
+            55,
+            61,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            63,
+            55,
+            87,
+            58
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            89,
+            55,
+            113,
+            58
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001007"
+    },
+    {
+      "name": "Wings_b6",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -18.2,
+        1.8,
+        -0.7
+      ],
+      "to": [
+        -6.0,
+        8.5,
+        0.7
+      ],
+      "origin": [
+        -12.1,
+        5.15,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            115,
+            55,
+            139,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            141,
+            55,
+            165,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            167,
+            55,
+            170,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            172,
+            55,
+            175,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            177,
+            55,
+            201,
+            58
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            203,
+            55,
+            227,
+            58
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001008"
+    },
+    {
+      "name": "Wings_b7",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -17.8,
+        -0.4,
+        -0.9
+      ],
+      "to": [
+        -6.4,
+        0.4,
+        0.9
+      ],
+      "origin": [
+        -12.1,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            229,
+            55,
+            252,
+            57
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            229,
+            55,
+            252,
+            57
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            1,
+            70,
+            5,
+            72
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            1,
+            70,
+            5,
+            72
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            7,
+            70,
+            30,
+            74
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            7,
+            70,
+            30,
+            74
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001009"
+    },
+    {
+      "name": "Wings_b8",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -31.7,
+        -8.5,
+        -0.7
+      ],
+      "to": [
+        -19.5,
+        -1.8,
+        0.7
+      ],
+      "origin": [
+        -25.6,
+        -5.15,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            55,
+            25,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            27,
+            55,
+            51,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            53,
+            55,
+            56,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            58,
+            55,
+            61,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            63,
+            55,
+            87,
+            58
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            89,
+            55,
+            113,
+            58
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001010"
+    },
+    {
+      "name": "Wings_b9",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -31.7,
+        1.8,
+        -0.7
+      ],
+      "to": [
+        -19.5,
+        8.5,
+        0.7
+      ],
+      "origin": [
+        -25.6,
+        5.15,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            115,
+            55,
+            139,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            141,
+            55,
+            165,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            167,
+            55,
+            170,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            172,
+            55,
+            175,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            177,
+            55,
+            201,
+            58
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            203,
+            55,
+            227,
+            58
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001011"
+    },
+    {
+      "name": "Wings_b10",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -31.3,
+        -0.4,
+        -0.9
+      ],
+      "to": [
+        -19.9,
+        0.4,
+        0.9
+      ],
+      "origin": [
+        -25.6,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            229,
+            55,
+            252,
+            57
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            229,
+            55,
+            252,
+            57
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            1,
+            70,
+            5,
+            72
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            1,
+            70,
+            5,
+            72
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            7,
+            70,
+            30,
+            74
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            7,
+            70,
+            30,
+            74
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001012"
+    },
+    {
+      "name": "Wings_b11",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -45.2,
+        -8.5,
+        -0.7
+      ],
+      "to": [
+        -33.0,
+        -1.8,
+        0.7
+      ],
+      "origin": [
+        -39.1,
+        -5.15,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            55,
+            25,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            27,
+            55,
+            51,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            53,
+            55,
+            56,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            58,
+            55,
+            61,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            63,
+            55,
+            87,
+            58
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            89,
+            55,
+            113,
+            58
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001013"
+    },
+    {
+      "name": "Wings_b12",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -45.2,
+        1.8,
+        -0.7
+      ],
+      "to": [
+        -33.0,
+        8.5,
+        0.7
+      ],
+      "origin": [
+        -39.1,
+        5.15,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            115,
+            55,
+            139,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            141,
+            55,
+            165,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            167,
+            55,
+            170,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            172,
+            55,
+            175,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            177,
+            55,
+            201,
+            58
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            203,
+            55,
+            227,
+            58
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001014"
+    },
+    {
+      "name": "Wings_b13",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -44.8,
+        -0.4,
+        -0.9
+      ],
+      "to": [
+        -33.4,
+        0.4,
+        0.9
+      ],
+      "origin": [
+        -39.1,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            229,
+            55,
+            252,
+            57
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            229,
+            55,
+            252,
+            57
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            1,
+            70,
+            5,
+            72
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            1,
+            70,
+            5,
+            72
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            7,
+            70,
+            30,
+            74
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            7,
+            70,
+            30,
+            74
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001015"
+    },
+    {
+      "name": "Wings_b14",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        6.0,
+        -8.5,
+        -0.7
+      ],
+      "to": [
+        18.2,
+        -1.8,
+        0.7
+      ],
+      "origin": [
+        12.1,
+        -5.15,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            55,
+            25,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            27,
+            55,
+            51,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            53,
+            55,
+            56,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            58,
+            55,
+            61,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            63,
+            55,
+            87,
+            58
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            89,
+            55,
+            113,
+            58
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001016"
+    },
+    {
+      "name": "Wings_b15",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        6.0,
+        1.8,
+        -0.7
+      ],
+      "to": [
+        18.2,
+        8.5,
+        0.7
+      ],
+      "origin": [
+        12.1,
+        5.15,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            115,
+            55,
+            139,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            141,
+            55,
+            165,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            167,
+            55,
+            170,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            172,
+            55,
+            175,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            177,
+            55,
+            201,
+            58
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            203,
+            55,
+            227,
+            58
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001017"
+    },
+    {
+      "name": "Wings_b16",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        6.4,
+        -0.4,
+        -0.9
+      ],
+      "to": [
+        17.8,
+        0.4,
+        0.9
+      ],
+      "origin": [
+        12.1,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            229,
+            55,
+            252,
+            57
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            229,
+            55,
+            252,
+            57
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            1,
+            70,
+            5,
+            72
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            1,
+            70,
+            5,
+            72
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            7,
+            70,
+            30,
+            74
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            7,
+            70,
+            30,
+            74
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001018"
+    },
+    {
+      "name": "Wings_b17",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        19.5,
+        -8.5,
+        -0.7
+      ],
+      "to": [
+        31.7,
+        -1.8,
+        0.7
+      ],
+      "origin": [
+        25.6,
+        -5.15,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            55,
+            25,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            27,
+            55,
+            51,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            53,
+            55,
+            56,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            58,
+            55,
+            61,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            63,
+            55,
+            87,
+            58
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            89,
+            55,
+            113,
+            58
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001019"
+    },
+    {
+      "name": "Wings_b18",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        19.5,
+        1.8,
+        -0.7
+      ],
+      "to": [
+        31.7,
+        8.5,
+        0.7
+      ],
+      "origin": [
+        25.6,
+        5.15,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            115,
+            55,
+            139,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            141,
+            55,
+            165,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            167,
+            55,
+            170,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            172,
+            55,
+            175,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            177,
+            55,
+            201,
+            58
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            203,
+            55,
+            227,
+            58
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001020"
+    },
+    {
+      "name": "Wings_b19",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        19.9,
+        -0.4,
+        -0.9
+      ],
+      "to": [
+        31.3,
+        0.4,
+        0.9
+      ],
+      "origin": [
+        25.6,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            229,
+            55,
+            252,
+            57
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            229,
+            55,
+            252,
+            57
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            1,
+            70,
+            5,
+            72
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            1,
+            70,
+            5,
+            72
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            7,
+            70,
+            30,
+            74
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            7,
+            70,
+            30,
+            74
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001021"
+    },
+    {
+      "name": "Wings_b20",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        33.0,
+        -8.5,
+        -0.7
+      ],
+      "to": [
+        45.2,
+        -1.8,
+        0.7
+      ],
+      "origin": [
+        39.1,
+        -5.15,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            1,
+            55,
+            25,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            27,
+            55,
+            51,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            53,
+            55,
+            56,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            58,
+            55,
+            61,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            63,
+            55,
+            87,
+            58
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            89,
+            55,
+            113,
+            58
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001022"
+    },
+    {
+      "name": "Wings_b21",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        33.0,
+        1.8,
+        -0.7
+      ],
+      "to": [
+        45.2,
+        8.5,
+        0.7
+      ],
+      "origin": [
+        39.1,
+        5.15,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            115,
+            55,
+            139,
+            68
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            141,
+            55,
+            165,
+            68
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            167,
+            55,
+            170,
+            68
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            172,
+            55,
+            175,
+            68
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            177,
+            55,
+            201,
+            58
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            203,
+            55,
+            227,
+            58
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001023"
+    },
+    {
+      "name": "Wings_b22",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        33.4,
+        -0.4,
+        -0.9
+      ],
+      "to": [
+        44.8,
+        0.4,
+        0.9
+      ],
+      "origin": [
+        39.1,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            229,
+            55,
+            252,
+            57
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            229,
+            55,
+            252,
+            57
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            1,
+            70,
+            5,
+            72
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            1,
+            70,
+            5,
+            72
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            7,
+            70,
+            30,
+            74
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            7,
+            70,
+            30,
+            74
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001024"
+    },
+    {
+      "name": "Wings_b23",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        -47.0,
+        -1.8,
+        -1.8
+      ],
+      "to": [
+        -45.5,
+        1.8,
+        1.8
+      ],
+      "origin": [
+        -46.25,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            70,
+            35,
+            77
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            70,
+            35,
+            77
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            37,
+            70,
+            44,
+            77
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            37,
+            70,
+            44,
+            77
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            32,
+            70,
+            35,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            70,
+            35,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001025"
+    },
+    {
+      "name": "Wings_b24",
+      "box_uv": false,
+      "rescale": false,
+      "from": [
+        45.5,
+        -1.8,
+        -1.8
+      ],
+      "to": [
+        47.0,
+        1.8,
+        1.8
+      ],
+      "origin": [
+        46.25,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            70,
+            35,
+            77
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            32,
+            70,
+            35,
+            77
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            37,
+            70,
+            44,
+            77
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            37,
+            70,
+            44,
+            77
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            32,
+            70,
+            35,
+            77
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            32,
+            70,
+            35,
+            77
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "00000000-0000-4000-8000-000000001026"
+    }
+  ],
+  "outliner": [
+    {
+      "name": "Root",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "00000000-0000-4000-8000-000000001001",
+      "export": true,
+      "visibility": true,
+      "children": [
+        "00000000-0000-4000-8000-000000001002",
+        "00000000-0000-4000-8000-000000001003",
+        "00000000-0000-4000-8000-000000001004",
+        {
+          "name": "Wings",
+          "origin": [
+            0.0,
+            24.0,
+            0.0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "uuid": "00000000-0000-4000-8000-000000001005",
+          "export": true,
+          "visibility": true,
+          "children": [
+            "00000000-0000-4000-8000-000000001006",
+            "00000000-0000-4000-8000-000000001007",
+            "00000000-0000-4000-8000-000000001008",
+            "00000000-0000-4000-8000-000000001009",
+            "00000000-0000-4000-8000-000000001010",
+            "00000000-0000-4000-8000-000000001011",
+            "00000000-0000-4000-8000-000000001012",
+            "00000000-0000-4000-8000-000000001013",
+            "00000000-0000-4000-8000-000000001014",
+            "00000000-0000-4000-8000-000000001015",
+            "00000000-0000-4000-8000-000000001016",
+            "00000000-0000-4000-8000-000000001017",
+            "00000000-0000-4000-8000-000000001018",
+            "00000000-0000-4000-8000-000000001019",
+            "00000000-0000-4000-8000-000000001020",
+            "00000000-0000-4000-8000-000000001021",
+            "00000000-0000-4000-8000-000000001022",
+            "00000000-0000-4000-8000-000000001023",
+            "00000000-0000-4000-8000-000000001024",
+            "00000000-0000-4000-8000-000000001025",
+            "00000000-0000-4000-8000-000000001026"
+          ]
+        }
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "path": "prop_solar_array.png",
+      "name": "prop_solar_array.png",
+      "id": "0",
+      "width": 256,
+      "height": 256,
+      "uv_width": 256,
+      "uv_height": 256,
+      "mode": "bitmap",
+      "saved": true,
+      "source": "data:image/png;base64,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"
+    }
+  ]
+}
