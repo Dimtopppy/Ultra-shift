@@ -86,7 +86,7 @@ godot --headless --export-release "Web" export/web/index.html
 
 ## Credits, License & Disclosure
 - **Engine**: Godot Engine 4.7.2 (MIT License)
-- **Audio & Shaders**: 100% procedural Web-safe WAV synthesis (`scripts/sound_bank.gd`) & custom GLSL sky/cel/post-processing shaders
+- **Audio & Shaders**: 5-track per-stage procedural stereo OST (`assets/audio/bgm_*.ogg` generated via `tools/build_ost.py`), 30+ procedural Web-safe WAV combat SFX (`scripts/sound_bank.gd`), & custom GLSL sky/cel/post-processing shaders
 - **Fonts**: Chakra Petch, JetBrains Mono, and Noto Sans SC Subset (SIL Open Font License 1.1 — see `assets/fonts/OFL_NOTICE.txt`)
 - **AI Disclosure**: AI assistance was used during prototyping, GDScript iteration, procedural asset generation scripts, and EN/JA/ZH localization drafting.
 - **License**: MIT License (see `LICENSE`)

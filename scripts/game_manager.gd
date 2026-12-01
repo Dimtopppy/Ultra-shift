@@ -1396,6 +1396,7 @@ func _start_new_run(stage_idx: int = -1) -> void:
 	_at_tape_start = false
 	_rewind.clear()
 	_sound.set_rewinding(false)
+	_sound.play_bgm("s%d" % clampi(_current_stage, 1, 4), 0.55)
 
 	_vfx.clear_all()
 	_clear_children(_projectiles_root)
@@ -2073,6 +2074,8 @@ func _enter_title_screen() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	_hud.clear_banner()
 	_hud.show_start_menu()
+	if _sound:
+		_sound.play_bgm("title", 0.0)
 
 func _on_start_game_requested() -> void:
 	if not _on_title_screen:
@@ -2090,6 +2093,7 @@ func _on_start_game_requested() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED if _player.is_first_person else Input.MOUSE_MODE_HIDDEN)
 	if _sound:
 		_sound.play_sfx("shift_td", -4.5, 0.04)
+		_sound.play_bgm("s%d" % clampi(_current_stage, 1, 4), 0.55)
 	_hud.show_banner(ShiftLoc.t("s%d_banner" % clampi(_current_stage, 1, 4)), ShiftConst.COL_CYAN, 3.4)
 
 func _toggle_pause() -> void:
@@ -2469,10 +2473,11 @@ func _process(delta: float) -> void:
 	elif _rewind.is_rewinding:
 		_commit_rewind()
 
-	# Animate spinning Data Shards & Room 3 Holographic Core + 132 BPM Club Pulse
+	# Animate spinning Data Shards & Room 3 Holographic Core + Dynamic Per-Stage BPM Pulse
 	var anim_dir: float = -2.2 if _rewind.is_rewinding else 1.0
 	_beat_time += real_dt * anim_dir
-	var beat_sec: float = 60.0 / 132.0
+	var cur_bpm: float = _sound.get_current_bpm() if _sound else 134.0
+	var beat_sec: float = 60.0 / maxf(cur_bpm, 60.0)
 	var beat_phase: float = fmod(absf(_beat_time), beat_sec) / beat_sec
 	var kick_pulse: float = pow(1.0 - beat_phase, 3.0)
 

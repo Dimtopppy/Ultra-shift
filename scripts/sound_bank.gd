@@ -5,11 +5,25 @@ const SFX_RATE: int = 22050
 const BGM_RATE: int = 16000
 
 var _streams: Dictionary = {}
+var _bgm_streams: Dictionary = {}
 var _sfx_players: Array[AudioStreamPlayer] = []
 var _sfx_idx: int = 0
 var _bgm_player: AudioStreamPlayer
+var _bgm_fade_player: AudioStreamPlayer
+var _bgm_fade_tween: Tween = null
+var _current_bgm_key: String = ""
+var _current_bgm_bpm: float = 134.0
+var _current_bgm_base_db: float = -8.2
 var _rewind_player: AudioStreamPlayer
 var bgm_muted: bool = false
+
+const BGM_CATALOG: Dictionary = {
+	"title": {"path": "res://assets/audio/bgm_title.ogg", "bpm": 118.0, "db": -9.0},
+	"s1": {"path": "res://assets/audio/bgm_stage1.ogg", "bpm": 134.0, "db": -8.2},
+	"s2": {"path": "res://assets/audio/bgm_stage2.ogg", "bpm": 116.0, "db": -8.0},
+	"s3": {"path": "res://assets/audio/bgm_stage3.ogg", "bpm": 142.0, "db": -8.2},
+	"s4": {"path": "res://assets/audio/bgm_stage4.ogg", "bpm": 152.0, "db": -7.8},
+}
 
 func _ready() -> void:
 	# Pool of polyphonic SFX players
@@ -21,8 +35,13 @@ func _ready() -> void:
 
 	_bgm_player = AudioStreamPlayer.new()
 	_bgm_player.bus = &"Master"
-	_bgm_player.volume_db = -10.5
+	_bgm_player.volume_db = -8.2
 	add_child(_bgm_player)
+
+	_bgm_fade_player = AudioStreamPlayer.new()
+	_bgm_fade_player.bus = &"Master"
+	_bgm_fade_player.volume_db = -80.0
+	add_child(_bgm_fade_player)
 
 	_rewind_player = AudioStreamPlayer.new()
 	_rewind_player.bus = &"Master"
@@ -30,14 +49,20 @@ func _ready() -> void:
 	add_child(_rewind_player)
 
 	_build_all_sounds()
-	_bgm_player.stream = _streams["bgm"]
-	_bgm_player.play()
+	_load_bgm_tracks()
 	_rewind_player.stream = _streams["rewind_loop"]
+	play_bgm("s1", 0.0)
 
 func _exit_tree() -> void:
+	if _bgm_fade_tween and _bgm_fade_tween.is_valid():
+		_bgm_fade_tween.kill()
+	_bgm_fade_tween = null
 	if _bgm_player:
 		_bgm_player.stop()
 		_bgm_player.stream = null
+	if _bgm_fade_player:
+		_bgm_fade_player.stop()
+		_bgm_fade_player.stream = null
 	if _rewind_player:
 		_rewind_player.stop()
 		_rewind_player.stream = null
@@ -46,6 +71,69 @@ func _exit_tree() -> void:
 			p.stop()
 			p.stream = null
 	_streams.clear()
+	_bgm_streams.clear()
+
+func _load_bgm_tracks() -> void:
+	_bgm_streams.clear()
+	for key in BGM_CATALOG.keys():
+		var info: Dictionary = BGM_CATALOG[key] as Dictionary
+		var st: AudioStream = load(String(info["path"])) as AudioStream
+		if st is AudioStreamOggVorbis:
+			(st as AudioStreamOggVorbis).loop = true
+		if st != null:
+			_bgm_streams[key] = st
+	if _bgm_streams.is_empty():
+		_bgm_streams["s1"] = _gen_bgm()
+
+func get_current_bpm() -> float:
+	return _current_bgm_bpm
+
+func play_bgm(track_key: String, fade_sec: float = 0.55) -> void:
+	var key: String = track_key if _bgm_streams.has(track_key) else "s1"
+	if not _bgm_streams.has(key):
+		return
+	var info: Dictionary = BGM_CATALOG.get(key, {"bpm": 134.0, "db": -8.2}) as Dictionary
+	_current_bgm_bpm = float(info.get("bpm", 134.0))
+	_current_bgm_base_db = float(info.get("db", -8.2))
+	if key == _current_bgm_key and _bgm_player and _bgm_player.playing:
+		return
+	_current_bgm_key = key
+
+	if _bgm_fade_tween and _bgm_fade_tween.is_valid():
+		_bgm_fade_tween.kill()
+	_bgm_fade_tween = null
+
+	var target_db: float = -80.0 if bgm_muted else _current_bgm_base_db
+	if fade_sec <= 0.02 or not _bgm_player.playing or bgm_muted:
+		_bgm_fade_player.stop()
+		_bgm_player.stop()
+		_bgm_player.stream = _bgm_streams[key]
+		_bgm_player.pitch_scale = 1.0
+		_bgm_player.volume_db = target_db
+		_bgm_player.play()
+		return
+
+	# Dual-deck smooth stereo crossfade (works even when Engine.time_scale == 0.0!)
+	var old_deck: AudioStreamPlayer = _bgm_player
+	var new_deck: AudioStreamPlayer = _bgm_fade_player
+	_bgm_player = new_deck
+	_bgm_fade_player = old_deck
+
+	new_deck.stop()
+	new_deck.stream = _bgm_streams[key]
+	new_deck.pitch_scale = 1.0
+	new_deck.volume_db = -36.0
+	new_deck.play()
+
+	_bgm_fade_tween = create_tween()
+	_bgm_fade_tween.set_ignore_time_scale(true)
+	_bgm_fade_tween.set_parallel(true)
+	_bgm_fade_tween.tween_property(new_deck, "volume_db", target_db, fade_sec)
+	_bgm_fade_tween.tween_property(old_deck, "volume_db", -52.0, fade_sec)
+	_bgm_fade_tween.chain().tween_callback(func():
+		if is_instance_valid(old_deck) and old_deck != _bgm_player:
+			old_deck.stop()
+	)
 
 func set_rewinding(active: bool) -> void:
 	if _rewind_player:
@@ -54,20 +142,27 @@ func set_rewinding(active: bool) -> void:
 		elif not active and _rewind_player.playing:
 			_rewind_player.stop()
 	if _bgm_player and not bgm_muted:
-		_bgm_player.volume_db = -22.0 if active else -10.5
-		if active:
-			_bgm_player.pitch_scale = 1.65
+		_bgm_player.volume_db = -20.0 if active else _current_bgm_base_db
+		_bgm_player.pitch_scale = 1.65 if active else 1.0
 
 func set_time_scale_pitch(ts: float) -> void:
 	if _rewind_player and _rewind_player.playing:
 		return
+	var p: float = lerpf(0.72, 1.0, clampf(ts, 0.0, 1.0))
 	if _bgm_player and not bgm_muted:
-		_bgm_player.pitch_scale = lerpf(0.72, 1.0, clampf(ts, 0.0, 1.0))
+		_bgm_player.pitch_scale = p
+	if _bgm_fade_player and _bgm_fade_player.playing:
+		_bgm_fade_player.pitch_scale = p
 
 func set_bgm_muted(muted: bool) -> void:
 	bgm_muted = muted
+	if _bgm_fade_tween and _bgm_fade_tween.is_valid():
+		_bgm_fade_tween.kill()
+		_bgm_fade_tween = null
+	if _bgm_fade_player:
+		_bgm_fade_player.stop()
 	if _bgm_player:
-		_bgm_player.volume_db = -80.0 if bgm_muted else -10.5
+		_bgm_player.volume_db = -80.0 if bgm_muted else _current_bgm_base_db
 
 func toggle_bgm() -> void:
 	set_bgm_muted(not bgm_muted)
@@ -151,7 +246,6 @@ func _build_all_sounds() -> void:
 	_streams["mech_charge"] = _gen_mech_charge()
 	_streams["mech_cannon_fire"] = _gen_mech_cannon_fire()
 	_streams["mech_cannon_boom"] = _gen_mech_cannon_boom()
-	_streams["bgm"] = _gen_bgm()
 
 func _gen_gun_td() -> AudioStreamWAV:
 	var n: int = int(SFX_RATE * 0.12)
