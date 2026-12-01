@@ -2821,7 +2821,7 @@ func _update_tactical_laser() -> void:
 
 func _process(_delta: float) -> void:
 	var now_usec: int = Time.get_ticks_usec()
-	var real_dt: float = clampf(float(now_usec - _last_real_usec) / 1000000.0, 0.0001, 0.05)
+	var real_dt: float = (1.0 / 60.0) if OS.has_feature("movie") else clampf(float(now_usec - _last_real_usec) / 1000000.0, 0.0001, 0.05)
 	_last_real_usec = now_usec
 
 	if _shift_debounce > 0.0:

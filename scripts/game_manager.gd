@@ -107,6 +107,8 @@ func _ready() -> void:
 	var ui_shot_dir: String = ""
 	var boss_shot_dir: String = ""
 	var run_pad_test: bool = false
+	var promo_clip: int = 0
+	var promo_shots_dir: String = ""
 	for a in OS.get_cmdline_user_args():
 		var sa: String = String(a)
 		if sa.begins_with("--stage="):
@@ -117,12 +119,20 @@ func _ready() -> void:
 			ui_shot_dir = sa.substr(12)
 		elif sa.begins_with("--bossshotdir="):
 			boss_shot_dir = sa.substr(14)
+		elif sa.begins_with("--promo-clip="):
+			promo_clip = int(sa.substr(13))
+		elif sa.begins_with("--promo-shots="):
+			promo_shots_dir = sa.substr(14)
 		elif sa == "--test-pads":
 			run_pad_test = true
-	_test_mode = (run_pad_test or boss_shot_dir != "" or ui_shot_dir != "" or shot_dir != "")
+	_test_mode = (run_pad_test or boss_shot_dir != "" or ui_shot_dir != "" or shot_dir != "" or promo_clip > 0)
 	_start_new_run(start_stage)
 	if run_pad_test:
 		_run_jump_pad_physics_test()
+	elif promo_clip > 0:
+		var pd_script: GDScript = load("res://tools/promo_director.gd") as GDScript
+		if pd_script:
+			pd_script.call("run_clip", self, promo_clip, promo_shots_dir)
 	elif boss_shot_dir != "":
 		_run_boss_showcase_tour(boss_shot_dir)
 	elif ui_shot_dir != "":
@@ -2432,7 +2442,7 @@ func _trigger_post_flash(col: Color, intensity: float = 0.85) -> void:
 
 func _process(delta: float) -> void:
 	var now_usec: int = Time.get_ticks_usec()
-	var real_dt: float = clampf(float(now_usec - _last_real_usec) / 1000000.0, 0.0001, 0.05)
+	var real_dt: float = (1.0 / 60.0) if OS.has_feature("movie") else clampf(float(now_usec - _last_real_usec) / 1000000.0, 0.0001, 0.05)
 	_last_real_usec = now_usec
 
 	if _paused or _on_title_screen or _warming_up:

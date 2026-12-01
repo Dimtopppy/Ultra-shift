@@ -1,7 +1,19 @@
 # ULTRA-SHIFT
 
+![ULTRA-SHIFT Banner](docs/media/banner_16x9.jpg)
+
 > **GitHub Game Off 2026 Entry** · Theme: **`SHIFT`**  
 > A stylized 4-stage, high-speed perspective-shifting action game built in **Godot 4.7 (WebGL2 / HTML5 & Desktop)** — where **every stage reinvents what pressing `[SHIFT]` means**.
+
+### Gameplay Gallery
+
+| Stage 01 · 2D↔3D Height-Collapse & Katana Reflect | Stage 02 · 1-Hit Monster Possession (Poolrooms & Watcher Eye) |
+| :---: | :---: |
+| ![Stage 01 Neon Skyline](docs/media/shot_01_s1_parkour.jpg) | ![Stage 02 Liminal Dreamcore](docs/media/shot_03_s2_watcher.jpg) |
+
+| Stage 03 · IRON-SHIFT Exo-Mech & 180° Multi-Gravity | Stage 04 · 2s Boss POV Hijack & Solar Eclipse Deity |
+| :---: | :---: |
+| ![Stage 03 Orbital Zero-G](docs/media/shot_05_s3_exomech.jpg) | ![Stage 04 Carcosa Eclipse](docs/media/shot_06_s4_boss_hijack.jpg) |
 
 ---
 

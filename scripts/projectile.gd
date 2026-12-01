@@ -474,13 +474,13 @@ func _physics_process(delta: float) -> void:
 		queue_free()
 	else:
 		# Enemy bullet hitting possessed host, player, or wall
-		if collider is Node and bool((collider as Node).get("is_possessed")) and (collider as Node).has_method("on_possessed_hit"):
+		if collider is Node and (collider as Node).get("is_possessed") == true and (collider as Node).has_method("on_possessed_hit"):
 			(collider as Node).call("on_possessed_hit", hit_pos, velocity.normalized(), 1)
 			queue_free()
 			return
 		if collider is Node and (collider as Node).has_method("on_hit_by_enemy"):
-			var p_is_fp: bool = bool((collider as Node).get("is_first_person"))
-			var p_occluded: bool = (not p_is_fp) and bool((collider as Node).get("is_td_occluded"))
+			var p_is_fp: bool = ((collider as Node).get("is_first_person") == true)
+			var p_occluded: bool = (not p_is_fp) and ((collider as Node).get("is_td_occluded") == true)
 			if p_occluded:
 				if game and game.has_method("on_occluded_dodge"):
 					game.call("on_occluded_dodge", hit_pos)

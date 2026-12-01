@@ -46,7 +46,7 @@ class ReticleDrawer:
 
 	func _process(_delta: float) -> void:
 		var now_u: int = Time.get_ticks_usec()
-		var rdt: float = clampf(float(now_u - _last_usec) / 1000000.0, 0.0001, 0.05)
+		var rdt: float = (1.0 / 60.0) if OS.has_feature("movie") else clampf(float(now_u - _last_usec) / 1000000.0, 0.0001, 0.05)
 		_last_usec = now_u
 		_t += rdt
 		if hitmarker_timer > 0.0:
@@ -971,7 +971,7 @@ class HudChromeLayer:
 
 	func _process(_delta: float) -> void:
 		var now_u: int = Time.get_ticks_usec()
-		var rdt: float = clampf(float(now_u - _last_usec) / 1000000.0, 0.0001, 0.05)
+		var rdt: float = (1.0 / 60.0) if OS.has_feature("movie") else clampf(float(now_u - _last_usec) / 1000000.0, 0.0001, 0.05)
 		_last_usec = now_u
 		_t += rdt
 		if boss_active and boss_max_hp > 0:
